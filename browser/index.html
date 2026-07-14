@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Chat</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Local Chat</h1>
+      <div class="status"><span id="dot" class="dot"></span><span id="status">Connecting</span></div>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite"></section>
+
+    <form id="form" autocomplete="off">
+      <input id="username" maxlength="24" placeholder="Your name" required>
+      <input id="message" maxlength="500" placeholder="Write a message" required disabled>
+      <button id="send" type="submit" disabled>Send</button>
+    </form>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
